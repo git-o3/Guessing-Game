@@ -2,7 +2,7 @@
 
 A fun interactive number guessing game that runs in your terminal. Pick a difficulty, guess the secret number, and see how few attempts it takes you to win.
 
-Project URL: https://roadmap.sh/projects/expense-tracker
+Project URL: https://roadmap.sh/projects/number-guessing-game
 
 ## Getting Started
 
